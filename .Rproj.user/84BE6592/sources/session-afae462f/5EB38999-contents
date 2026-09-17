@@ -1,3 +1,0 @@
-html = readLines(con = "index.html", encoding = "UTF-8", warn = FALSE)
-html = gsub(pattern = ">[[:space:]]*<", replacement = ">\n<", x = html)
-writeLines(text = html, con = "index.html", useBytes = TRUE)
